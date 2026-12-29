@@ -5,7 +5,7 @@ This is a lightweight demonstration file. It uses no external ML libraries,
 so you can run it with a standard Python installation.
 """
 
-LEARNING_RATE = 0.01
+LEARNING_RATE = 0.0005
 EPOCHS = 10
 
 
