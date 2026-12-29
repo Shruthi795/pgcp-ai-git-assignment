@@ -6,7 +6,7 @@ so you can run it with a standard Python installation.
 """
 
 LEARNING_RATE = 0.0005
-EPOCHS = 10
+EPOCHS = 50
 F1_THRESHOLD = 0.85
 RANDOM_SEED = 42
 
