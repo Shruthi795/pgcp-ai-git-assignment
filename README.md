@@ -26,3 +26,5 @@ Use this repository to practise:
 - Publishing the repository to GitHub and creating a Pull Request.
 
 This is a learning/demo script, not a production ML model.
+
+Work in progress: updating project documentation.
