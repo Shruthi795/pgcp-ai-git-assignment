@@ -11,6 +11,7 @@ EPOCHS = 50
 
 F1_THRESHOLD = 0.85
 RANDOM_SEED = 42
+N_FOLDS = 5
 
 def train_model():
     print("Starting baseline model training...")
