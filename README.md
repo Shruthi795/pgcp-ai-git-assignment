@@ -32,3 +32,4 @@ Work in progress: updating project documentation.
 Usage: Run the training script using python train_model.py.
 
 Model evaluation includes F1-score analysis.
+The model uses random seed 42 for reproducibility.
