@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Datasets and exported data
+*.csv
+*.json
+data/
+datasets/
+
+# Model files and checkpoints
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.onnx
+checkpoints/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
