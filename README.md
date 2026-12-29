@@ -30,3 +30,5 @@ This is a learning/demo script, not a production ML model.
 Work in progress: updating project documentation.
 
 Usage: Run the training script using python train_model.py.
+
+Model evaluation includes F1-score analysis.
